@@ -1,0 +1,5 @@
+tensorflow>=2.10  # includes GPU support (requires CUDA + cuDNN installed)
+numpy
+matplotlib
+scikit-learn
+seaborn
